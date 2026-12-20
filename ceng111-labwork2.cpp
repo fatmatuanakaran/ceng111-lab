@@ -14,7 +14,7 @@ int main() {
 	cout << number2 << '\n';
 
 	for (int i = number1; i <= number2; ++i) {
-		std::cout << i << '\n';
+		cout << i << '\n';
 		}
 	return 0;
 	}
